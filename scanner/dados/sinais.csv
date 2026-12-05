@@ -97,3 +97,10 @@ leitura,liga,jogo_id,inicio,casa_time,fora_time,resultado,casa,odd,prob_justa,va
 2026-11-21T21:34:26+00:00,soccer_epl,0c1ccc010b185ada698661a21316696c,2026-12-03T20:00:00Z,Tottenham Hotspur,Fulham,Draw,888,3.5,0.3983,0.3941,betfair_ex_eu,1.02
 2026-11-22T17:02:56+00:00,soccer_epl,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,H,Betclic,3.42,0.42375,0.4492,betfair_ex_eu,1.38
 2026-11-22T17:02:56+00:00,soccer_epl,4bd9a6fe4abb6774b3e8700b3dbe8d00,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,H,888,3.6,0.42375,0.5255,betfair_ex_eu,1.38
+2026-12-05T22:39:59+00:00,soccer_epl,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,A,Betclic,3.68,0.33219,0.2225,betfair_ex_eu,1.09
+2026-12-05T22:39:59+00:00,soccer_epl,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,A,888,3.8,0.33219,0.2623,betfair_ex_eu,1.09
+2026-12-05T22:39:59+00:00,soccer_epl,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,Draw,Betclic,3.63,0.32621,0.1841,betfair_ex_eu,1.11
+2026-12-05T22:39:59+00:00,soccer_epl,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,Draw,888,3.7,0.32621,0.207,betfair_ex_eu,1.11
+2026-12-05T22:39:59+00:00,soccer_epl,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,Draw,888,4.0,0.37394,0.4957,betfair_ex_eu,1.01
+2026-12-05T22:39:59+00:00,soccer_epl,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,Draw,Betclic,3.45,0.34416,0.1873,betfair_ex_eu,1.01
+2026-12-05T22:39:59+00:00,soccer_epl,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,Draw,888,3.5,0.34416,0.2045,betfair_ex_eu,1.01
