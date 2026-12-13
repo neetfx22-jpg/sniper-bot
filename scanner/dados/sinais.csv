@@ -104,3 +104,18 @@ leitura,liga,jogo_id,inicio,casa_time,fora_time,resultado,casa,odd,prob_justa,va
 2026-12-05T22:39:59+00:00,soccer_epl,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,Draw,888,4.0,0.37394,0.4957,betfair_ex_eu,1.01
 2026-12-05T22:39:59+00:00,soccer_epl,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,Draw,Betclic,3.45,0.34416,0.1873,betfair_ex_eu,1.01
 2026-12-05T22:39:59+00:00,soccer_epl,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,Draw,888,3.5,0.34416,0.2045,betfair_ex_eu,1.01
+2026-12-13T01:04:43+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,Draw,Betclic,3.25,0.34194,0.1113,betfair_ex_eu,1.02
+2026-12-13T01:04:43+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,Draw,888,3.4,0.34194,0.1626,betfair_ex_eu,1.02
+2026-12-13T01:04:43+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,A,888,3.1,0.33302,0.0324,betfair_ex_eu,1.06
+2026-12-13T01:04:43+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,Draw,Betclic,3.27,0.34608,0.1317,betfair_ex_eu,1.02
+2026-12-13T01:04:43+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,Draw,888,3.3,0.34608,0.1421,betfair_ex_eu,1.02
+2026-12-13T01:04:43+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,Draw,Betclic,3.75,0.34831,0.3062,betfair_ex_eu,1.01
+2026-12-13T01:04:43+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,Draw,888,3.9,0.34831,0.3584,betfair_ex_eu,1.01
+2026-12-13T01:04:43+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,H,Betclic,3.73,0.32903,0.2273,betfair_ex_eu,1.06
+2026-12-13T01:04:43+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,H,888,3.8,0.32903,0.2503,betfair_ex_eu,1.06
+2026-12-13T01:04:43+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,Draw,Betclic,3.45,0.34194,0.1797,betfair_ex_eu,1.02
+2026-12-13T01:04:43+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,Draw,888,3.5,0.34194,0.1968,betfair_ex_eu,1.02
+2026-12-13T01:04:43+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,A,Betclic,3.25,0.32903,0.0694,betfair_ex_eu,1.06
+2026-12-13T01:04:43+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,A,888,3.4,0.32903,0.1187,betfair_ex_eu,1.06
+2026-12-13T01:04:43+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,Draw,Betclic,3.15,0.34194,0.0771,betfair_ex_eu,1.02
+2026-12-13T01:04:43+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,Draw,888,3.1,0.34194,0.06,betfair_ex_eu,1.02
