@@ -43331,3 +43331,282 @@ leitura,liga,jogo_id,inicio,casa_time,fora_time,resultado,ref_casa,ref_odd,prob_
 2026-12-18T15:41:41+00:00,soccer_france_ligue_one,38cfbed2cdabbe641819359c89c516a3,2027-01-03T19:45:00Z,RC Lens,Paris Saint Germain,A,pinnacle,1.63,0.58251,1.7,onexbet,15,1.52,1.61
 2026-12-18T15:41:41+00:00,soccer_france_ligue_one,38cfbed2cdabbe641819359c89c516a3,2027-01-03T19:45:00Z,RC Lens,Paris Saint Germain,H,pinnacle,4.63,0.20507,5.0,unibet_se,15,4.2,4.33
 2026-12-18T15:41:41+00:00,soccer_france_ligue_one,38cfbed2cdabbe641819359c89c516a3,2027-01-03T19:45:00Z,RC Lens,Paris Saint Germain,Draw,pinnacle,4.47,0.21241,4.62,onexbet,15,4.1,4.2
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,fe59758373b7846d56700630748200ca,2026-12-19T18:00:00Z,Alverca,Gil Vicente,H,pinnacle,2.52,0.38307,2.56,gtbets,18,2.3,2.45
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,fe59758373b7846d56700630748200ca,2026-12-19T18:00:00Z,Alverca,Gil Vicente,A,pinnacle,3.09,0.31241,3.2,betonlineag,18,2.87,2.9
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,fe59758373b7846d56700630748200ca,2026-12-19T18:00:00Z,Alverca,Gil Vicente,Draw,pinnacle,3.17,0.30452,3.25,matchbook,18,3.15,3.0
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,28a04266220d03cc0b3885aff45d3750,2026-12-19T20:30:00Z,Arouca,Casa Pia,H,pinnacle,1.88,0.50738,1.94,matchbook,18,1.82,1.85
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,28a04266220d03cc0b3885aff45d3750,2026-12-19T20:30:00Z,Arouca,Casa Pia,A,pinnacle,4.43,0.21532,4.8,matchbook,18,4.05,4.0
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,28a04266220d03cc0b3885aff45d3750,2026-12-19T20:30:00Z,Arouca,Casa Pia,Draw,pinnacle,3.44,0.27729,3.55,matchbook,18,3.3,3.3
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,ce674cd40905622e485f4f077a734c84,2026-12-20T15:30:00Z,Nacional,Moreirense FC,A,pinnacle,2.89,0.33094,3.05,matchbook,18,2.78,2.75
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,ce674cd40905622e485f4f077a734c84,2026-12-20T15:30:00Z,Nacional,Moreirense FC,H,pinnacle,2.66,0.35955,2.7,matchbook,18,2.42,2.5
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,ce674cd40905622e485f4f077a734c84,2026-12-20T15:30:00Z,Nacional,Moreirense FC,Draw,pinnacle,3.09,0.30952,3.15,gtbets,18,3.07,3.0
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,c19707b1c9aa31f54b1c19e3f646a8fe,2026-12-20T18:00:00Z,CF Estrela,CS Maritimo,H,pinnacle,2.07,0.46084,2.08,matchbook,17,1.93,2.0
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,c19707b1c9aa31f54b1c19e3f646a8fe,2026-12-20T18:00:00Z,CF Estrela,CS Maritimo,A,pinnacle,3.61,0.26425,4.0,matchbook,17,3.53,3.6
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,c19707b1c9aa31f54b1c19e3f646a8fe,2026-12-20T18:00:00Z,CF Estrela,CS Maritimo,Draw,pinnacle,3.47,0.27491,3.45,matchbook,17,3.35,3.3
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,dd2aa42799b26ee608f10caf910b2c74,2026-12-20T20:30:00Z,Santa Clara,Vitória SC,H,pinnacle,2.46,0.38847,2.5,matchbook,18,2.2,2.3
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,dd2aa42799b26ee608f10caf910b2c74,2026-12-20T20:30:00Z,Santa Clara,Vitória SC,A,pinnacle,3.01,0.31749,3.1,tipico_de,18,2.85,2.9
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,dd2aa42799b26ee608f10caf910b2c74,2026-12-20T20:30:00Z,Santa Clara,Vitória SC,Draw,pinnacle,3.25,0.29404,3.35,matchbook,18,3.17,3.1
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,70331a1e2004af674f62c3517c3839c5,2026-12-21T18:45:00Z,Rio Ave FC,Benfica,A,pinnacle,1.12,0.85176,1.14,matchbook,17,1.08,1.11
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,70331a1e2004af674f62c3517c3839c5,2026-12-21T18:45:00Z,Rio Ave FC,Benfica,H,pinnacle,17.29,0.05517,21.0,matchbook,17,14.75,17.0
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,70331a1e2004af674f62c3517c3839c5,2026-12-21T18:45:00Z,Rio Ave FC,Benfica,Draw,pinnacle,10.25,0.09307,11.0,matchbook,17,8.0,9.5
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,31348cffd76312794d62f735906f8617,2026-12-21T20:45:00Z,Famalicão,FC Porto,H,pinnacle,7.04,0.13497,7.2,tipico_de,16,6.6,6.0
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,31348cffd76312794d62f735906f8617,2026-12-21T20:45:00Z,Famalicão,FC Porto,A,pinnacle,1.45,0.65528,1.45,gtbets,16,1.36,1.44
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,31348cffd76312794d62f735906f8617,2026-12-21T20:45:00Z,Famalicão,FC Porto,Draw,pinnacle,4.53,0.20975,4.6,tipico_de,16,4.35,4.0
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,a93e4f2c350026246c0a25c01fc0ee76,2026-12-22T18:45:00Z,Braga,Académico de Viseu,A,pinnacle,7.7,0.12288,7.5,unibet_se,17,6.4,7.0
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,a93e4f2c350026246c0a25c01fc0ee76,2026-12-22T18:45:00Z,Braga,Académico de Viseu,H,pinnacle,1.4,0.67582,1.4,williamhill,17,1.36,1.4
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,a93e4f2c350026246c0a25c01fc0ee76,2026-12-22T18:45:00Z,Braga,Académico de Viseu,Draw,pinnacle,4.7,0.20131,4.8,tipico_de,17,4.4,4.4
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,4f1841a9aef77583f8479fb1c91b014b,2026-12-22T20:45:00Z,Sporting Lisbon,Estoril,A,pinnacle,12.31,0.07748,14.0,tipico_de,15,11.0,12.0
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,4f1841a9aef77583f8479fb1c91b014b,2026-12-22T20:45:00Z,Sporting Lisbon,Estoril,H,pinnacle,1.19,0.80148,1.19,coolbet,15,1.14,1.18
+2026-12-18T20:27:00+00:00,soccer_portugal_primeira_liga,4f1841a9aef77583f8479fb1c91b014b,2026-12-22T20:45:00Z,Sporting Lisbon,Estoril,Draw,pinnacle,7.88,0.12104,8.2,tipico_de,15,6.6,7.5
+2026-12-18T20:27:00+00:00,soccer_epl,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,H,pinnacle,1.93,0.50109,2.02,matchbook,23,1.88,1.85
+2026-12-18T20:27:00+00:00,soccer_epl,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,A,pinnacle,3.77,0.25653,3.93,betonlineag,23,3.53,3.6
+2026-12-18T20:27:00+00:00,soccer_epl,fc73f0c76cc7c7d2a4c371486578dddd,2026-12-19T12:30:00Z,Brentford,Newcastle United,Draw,pinnacle,3.99,0.24238,4.1,unibet_se,23,3.78,3.75
+2026-12-18T20:27:00+00:00,soccer_epl,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,H,pinnacle,1.41,0.68449,1.44,matchbook,23,1.36,1.36
+2026-12-18T20:27:00+00:00,soccer_epl,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,A,pinnacle,7.88,0.12248,8.5,unibet_se,23,6.9,7.5
+2026-12-18T20:27:00+00:00,soccer_epl,f5e520d67f4c776f3b24ba967e835d4c,2026-12-19T15:00:00Z,Bournemouth,Coventry City,Draw,pinnacle,5.0,0.19303,5.2,unibet_se,23,5.0,4.75
+2026-12-18T20:27:00+00:00,soccer_epl,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,A,pinnacle,4.57,0.21167,4.8,unibet_se,23,4.35,4.2
+2026-12-18T20:27:00+00:00,soccer_epl,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,H,pinnacle,1.81,0.53444,1.87,onexbet,23,1.75,1.8
+2026-12-18T20:27:00+00:00,soccer_epl,66284619d2539becc21eabc92bcfdc67,2026-12-19T15:00:00Z,Leeds United,Fulham,Draw,pinnacle,3.81,0.25389,3.9,unibet_se,23,3.6,3.5
+2026-12-18T20:27:00+00:00,soccer_epl,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,A,pinnacle,10.98,0.08759,13.0,nordicbet,23,10.5,9.5
+2026-12-18T20:27:00+00:00,soccer_epl,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,H,pinnacle,1.23,0.78191,1.28,onexbet,23,1.2,1.22
+2026-12-18T20:27:00+00:00,soccer_epl,071f9e0e91b0a046d4ea64ceb0634310,2026-12-19T15:00:00Z,Manchester City,Hull City,Draw,pinnacle,7.37,0.1305,7.8,matchbook,23,6.6,6.5
+2026-12-18T20:27:00+00:00,soccer_epl,6a21bda9a4928a268d1cf1c325cc4c2e,2026-12-19T17:30:00Z,Liverpool,Tottenham Hotspur,H,pinnacle,1.91,0.50737,1.94,matchbook,23,1.81,1.85
+2026-12-18T20:27:00+00:00,soccer_epl,6a21bda9a4928a268d1cf1c325cc4c2e,2026-12-19T17:30:00Z,Liverpool,Tottenham Hotspur,A,pinnacle,4.09,0.23694,4.25,unibet_se,23,3.75,3.7
+2026-12-18T20:27:00+00:00,soccer_epl,6a21bda9a4928a268d1cf1c325cc4c2e,2026-12-19T17:30:00Z,Liverpool,Tottenham Hotspur,Draw,pinnacle,3.79,0.25569,4.12,onexbet,23,3.8,3.7
+2026-12-18T20:27:00+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,H,pinnacle,1.32,0.73379,1.35,onexbet,23,1.27,1.3
+2026-12-18T20:27:00+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,A,pinnacle,9.68,0.10006,10.5,matchbook,23,8.75,8.5
+2026-12-18T20:27:00+00:00,soccer_epl,e659a79df5633ddadf312a6330fbc67b,2026-12-20T14:00:00Z,Brighton and Hove Albion,Ipswich Town,Draw,pinnacle,5.83,0.16614,6.0,tipico_de,23,5.75,5.0
+2026-12-18T20:27:00+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,A,pinnacle,3.2,0.30357,3.29,onexbet,23,3.07,3.0
+2026-12-18T20:27:00+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,H,pinnacle,2.37,0.40988,2.48,matchbook,23,2.25,2.25
+2026-12-18T20:27:00+00:00,soccer_epl,d77966ec6ba0c8de6c15541c939b1485,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,Draw,pinnacle,3.39,0.28655,3.55,unibet_se,23,3.25,3.3
+2026-12-18T20:27:00+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,A,pinnacle,3.63,0.26735,3.75,matchbook,23,3.42,3.4
+2026-12-18T20:27:00+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,H,pinnacle,2.17,0.44722,2.22,onexbet,23,2.05,2.1
+2026-12-18T20:27:00+00:00,soccer_epl,4f187b95a94aa710c1110225c05a7313,2026-12-20T14:00:00Z,Nottingham Forest,Everton,Draw,pinnacle,3.4,0.28543,3.49,onexbet,23,3.32,3.25
+2026-12-18T20:27:00+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,H,pinnacle,1.37,0.70616,1.41,onexbet,23,1.36,1.36
+2026-12-18T20:27:00+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,A,pinnacle,7.89,0.12262,8.5,unibet_se,23,6.4,7.0
+2026-12-18T20:27:00+00:00,soccer_epl,62a071dd8ec7c330800083b0cec9f74c,2026-12-20T16:30:00Z,Arsenal,Manchester United,Draw,pinnacle,5.65,0.17123,5.9,matchbook,23,5.25,5.0
+2026-12-18T20:27:00+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,A,pinnacle,3.37,0.28746,3.6,onexbet,23,3.22,3.3
+2026-12-18T20:27:00+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,H,pinnacle,2.09,0.46351,2.12,matchbook,23,1.94,1.95
+2026-12-18T20:27:00+00:00,soccer_epl,99bda48fd8bed04e7157ac15a1b50a9a,2026-12-21T20:00:00Z,Chelsea,Aston Villa,Draw,pinnacle,3.89,0.24903,4.03,onexbet,23,3.65,3.7
+2026-12-18T20:27:00+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,H,pinnacle,2.31,0.41354,2.4,onexbet,16,2.17,2.3
+2026-12-18T20:27:00+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,A,pinnacle,3.07,0.31116,3.2,tipico_de,16,2.95,2.9
+2026-12-18T20:27:00+00:00,soccer_epl,9b2b8f1670af8c1e03edf1e9f5e2e2f7,2026-12-26T12:30:00Z,Aston Villa,Leeds United,Draw,pinnacle,3.47,0.2753,3.6,unibet_se,16,3.35,3.3
+2026-12-18T20:27:00+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,A,pinnacle,3.26,0.29284,3.49,onexbet,16,3.18,3.3
+2026-12-18T20:27:00+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,H,pinnacle,2.16,0.44197,2.2,onexbet,16,2.03,2.1
+2026-12-18T20:27:00+00:00,soccer_epl,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,Draw,pinnacle,3.6,0.26518,3.75,unibet_se,16,3.42,3.4
+2026-12-18T20:27:00+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,A,pinnacle,1.81,0.5255,1.93,onexbet,16,1.73,1.8
+2026-12-18T20:27:00+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,H,pinnacle,3.95,0.2408,4.16,betsson,16,3.9,4.0
+2026-12-18T20:27:00+00:00,soccer_epl,a9308d139486c3c9767c76add61aada4,2026-12-26T15:00:00Z,Ipswich Town,Brentford,Draw,pinnacle,4.07,0.2337,4.1,unibet_se,16,3.75,3.7
+2026-12-18T20:27:00+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,A,pinnacle,1.97,0.48435,2.08,unibet_se,16,1.96,2.0
+2026-12-18T20:27:00+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,H,pinnacle,3.83,0.24913,3.9,tipico_de,16,3.35,3.5
+2026-12-18T20:27:00+00:00,soccer_epl,e2a2fa09d2bd02cdc67c863c701b4d39,2026-12-26T15:00:00Z,Fulham,Brighton and Hove Albion,Draw,pinnacle,3.58,0.26653,3.71,onexbet,16,3.42,3.4
+2026-12-18T20:27:00+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,H,pinnacle,1.86,0.51241,1.94,onexbet,16,1.76,1.85
+2026-12-18T20:27:00+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,A,pinnacle,4.38,0.2176,4.6,unibet_se,16,4.2,4.0
+2026-12-18T20:27:00+00:00,soccer_epl,7064340b123ba9c9621fc6e531258efa,2026-12-26T15:00:00Z,Everton,Sunderland,Draw,pinnacle,3.53,0.26999,3.62,onexbet,16,3.37,3.3
+2026-12-18T20:27:00+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,H,pinnacle,5.53,0.17191,5.7,tipico_de,16,5.0,5.0
+2026-12-18T20:27:00+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,A,pinnacle,1.54,0.61731,1.64,unibet_se,16,1.51,1.53
+2026-12-18T20:27:00+00:00,soccer_epl,680ffa7384c1137e4ff2049506e55af2,2026-12-26T17:30:00Z,Hull City,Liverpool,Draw,pinnacle,4.51,0.21079,4.57,onexbet,16,4.2,4.2
+2026-12-18T20:27:00+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,A,pinnacle,1.81,0.52679,1.92,onexbet,16,1.75,1.85
+2026-12-18T20:27:00+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,H,pinnacle,4.01,0.23778,4.1,tipico_de,16,3.73,3.7
+2026-12-18T20:27:00+00:00,soccer_epl,ea74062cacb8d0c5b9267b578f2c63db,2026-12-26T20:00:00Z,Newcastle United,Manchester City,Draw,pinnacle,4.05,0.23543,4.25,unibet_se,16,3.85,3.8
+2026-12-18T20:27:00+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,A,pinnacle,1.7,0.5593,1.83,onexbet,16,1.62,1.75
+2026-12-18T20:27:00+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,H,pinnacle,4.33,0.21959,4.61,betsson,16,4.0,3.9
+2026-12-18T20:27:00+00:00,soccer_epl,35e5fdddd98872b3c4efe4a58ce46563,2026-12-27T14:00:00Z,Coventry City,Chelsea,Draw,pinnacle,4.3,0.22112,4.4,unibet_se,16,3.83,3.9
+2026-12-18T20:27:00+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,H,pinnacle,2.12,0.45043,2.17,onexbet,16,2.0,2.1
+2026-12-18T20:27:00+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,A,pinnacle,3.3,0.28937,3.53,onexbet,16,3.03,3.25
+2026-12-18T20:27:00+00:00,soccer_epl,5b74cd66d034e40568553b0e702b69f1,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,Draw,pinnacle,3.67,0.2602,3.8,unibet_se,16,3.35,3.4
+2026-12-18T20:27:00+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,A,pinnacle,1.44,0.65914,1.48,onexbet,16,1.37,1.44
+2026-12-18T20:27:00+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,H,pinnacle,6.69,0.14188,7.38,onexbet,16,5.9,6.5
+2026-12-18T20:27:00+00:00,soccer_epl,66cb0f1b125af7ca4659af3183762b24,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,Draw,pinnacle,4.77,0.19898,4.88,onexbet,16,4.35,4.4
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,4e063d889e9d5d8bc623315204500961,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,A,pinnacle,5.67,0.17059,6.2,matchbook,19,5.5,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,4e063d889e9d5d8bc623315204500961,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,H,pinnacle,1.52,0.63635,1.57,onexbet,19,1.47,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,4e063d889e9d5d8bc623315204500961,2026-12-19T13:00:00Z,Sevilla,Real Racing Club de Santander,Draw,pinnacle,5.01,0.19306,5.1,matchbook,19,4.6,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,A,pinnacle,3.55,0.27316,3.7,matchbook,19,3.33,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,H,pinnacle,2.2,0.44078,2.27,onexbet,19,2.12,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,3e1b08cd98612c721defb58a375b1920,2026-12-19T15:15:00Z,Valencia,Espanyol,Draw,pinnacle,3.39,0.28605,3.48,onexbet,19,3.23,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,031ed5df797e224f00ff459e454c7013,2026-12-19T17:30:00Z,CA Osasuna,Villarreal,H,pinnacle,3.24,0.29928,3.35,matchbook,19,3.07,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,031ed5df797e224f00ff459e454c7013,2026-12-19T17:30:00Z,CA Osasuna,Villarreal,A,pinnacle,2.2,0.44076,2.29,onexbet,19,2.15,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,031ed5df797e224f00ff459e454c7013,2026-12-19T17:30:00Z,CA Osasuna,Villarreal,Draw,pinnacle,3.73,0.25996,3.75,unibet_nl,19,3.47,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,H,pinnacle,1.13,0.85444,1.15,onexbet,19,1.11,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,A,pinnacle,17.27,0.05591,21.0,unibet_se,19,14.0,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,c12d606772a0fb6a8391f1fb99b89f91,2026-12-19T20:00:00Z,Barcelona,Real Sociedad,Draw,pinnacle,10.77,0.08965,12.0,unibet_se,19,9.25,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,28bfbdee12aebdbb2d7447d3b355f1ef,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,A,pinnacle,5.55,0.17452,6.0,matchbook,19,5.1,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,28bfbdee12aebdbb2d7447d3b355f1ef,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,H,pinnacle,1.6,0.60535,1.65,onexbet,19,1.55,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,28bfbdee12aebdbb2d7447d3b355f1ef,2026-12-20T13:00:00Z,Rayo Vallecano,Málaga,Draw,pinnacle,4.4,0.22013,4.5,matchbook,19,4.15,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,26db0f34cd9185b4ee432fa46b96cbcb,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,A,pinnacle,2.04,0.47522,2.12,matchbook,18,1.96,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,26db0f34cd9185b4ee432fa46b96cbcb,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,H,pinnacle,3.9,0.24858,4.1,unibet_nl,18,3.6,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,26db0f34cd9185b4ee432fa46b96cbcb,2026-12-20T15:15:00Z,Celta Vigo,Atlético Madrid,Draw,pinnacle,3.51,0.2762,3.65,unibet_nl,18,3.42,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,H,pinnacle,1.81,0.53567,1.84,onexbet,19,1.73,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,A,pinnacle,4.81,0.20157,4.9,matchbook,19,4.4,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,b6df888a4e89e3e431437e7d5bc8c56b,2026-12-20T17:30:00Z,Alavés,Elche CF,Draw,pinnacle,3.69,0.26276,3.94,onexbet,19,3.63,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,H,pinnacle,2.5,0.38835,2.52,matchbook,19,2.35,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,A,pinnacle,3.21,0.30245,3.3,unibet_se,19,2.98,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,e37452b3e3fadd50727efd890672c99b,2026-12-20T17:30:00Z,Getafe,Levante,Draw,pinnacle,3.14,0.3092,3.38,onexbet,19,3.13,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,f39ad3b2d7ee539f8c661ce41b931a29,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,H,pinnacle,12.33,0.07808,13.0,matchbook,19,10.25,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,f39ad3b2d7ee539f8c661ce41b931a29,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,A,pinnacle,1.22,0.78913,1.26,unibet_se,19,1.2,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,f39ad3b2d7ee539f8c661ce41b931a29,2026-12-20T20:00:00Z,Deportivo La Coruña,Real Madrid,Draw,pinnacle,7.25,0.13279,7.6,matchbook,19,6.9,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,757d17128db67ba3b3eb351149229ff8,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,H,pinnacle,1.96,0.49474,2.09,onexbet,19,1.84,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,757d17128db67ba3b3eb351149229ff8,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,A,pinnacle,3.76,0.25789,3.9,matchbook,19,3.58,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,757d17128db67ba3b3eb351149229ff8,2026-12-21T20:00:00Z,Athletic Bilbao,Real Betis,Draw,pinnacle,3.92,0.24737,4.0,matchbook,19,3.6,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,A,pinnacle,1.76,0.54144,1.82,onexbet,12,1.67,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,H,pinnacle,4.41,0.21608,4.75,unibet_se,12,4.1,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,ff08e916069f446df13d7d0f27d89022,2027-01-02T13:00:00Z,Rayo Vallecano,Atlético Madrid,Draw,pinnacle,3.93,0.24248,4.09,onexbet,12,3.63,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,H,pinnacle,2.61,0.36614,2.68,onexbet,13,2.42,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,A,pinnacle,2.69,0.35525,2.78,onexbet,13,2.55,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,c2478bdbc2c0590f4acf60d1cc4c0f04,2027-01-02T15:15:00Z,Levante,Valencia,Draw,pinnacle,3.43,0.27861,3.53,onexbet,13,3.18,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,34def6f4750119856258d02831d6c9ea,2027-01-02T17:30:00Z,Real Sociedad,CA Osasuna,A,pinnacle,4.33,0.22026,4.45,onexbet,13,4.0,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,34def6f4750119856258d02831d6c9ea,2027-01-02T17:30:00Z,Real Sociedad,CA Osasuna,H,pinnacle,1.78,0.53581,1.83,unibet_se,13,1.67,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,34def6f4750119856258d02831d6c9ea,2027-01-02T17:30:00Z,Real Sociedad,CA Osasuna,Draw,pinnacle,3.91,0.24392,4.11,onexbet,13,3.65,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,4702c08839779282168d2aa43c5574e3,2027-01-02T20:00:00Z,Espanyol,Barcelona,A,pinnacle,1.3,0.72499,1.31,onexbet,13,1.24,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,4702c08839779282168d2aa43c5574e3,2027-01-02T20:00:00Z,Espanyol,Barcelona,H,pinnacle,8.01,0.11766,9.6,onexbet,13,7.25,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,4702c08839779282168d2aa43c5574e3,2027-01-02T20:00:00Z,Espanyol,Barcelona,Draw,pinnacle,5.99,0.15734,6.67,onexbet,13,5.75,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,53155e04237a95a51fdf43b877839d10,2027-01-03T13:00:00Z,Villarreal,Sevilla,A,pinnacle,3.72,0.2563,3.8,tipico_de,13,3.33,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,53155e04237a95a51fdf43b877839d10,2027-01-03T13:00:00Z,Villarreal,Sevilla,H,pinnacle,1.94,0.49147,2.02,onexbet,13,1.81,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,53155e04237a95a51fdf43b877839d10,2027-01-03T13:00:00Z,Villarreal,Sevilla,Draw,pinnacle,3.78,0.25223,3.9,unibet_se,13,3.47,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,fc024ad509a94c943ee4a8f95afbd47a,2027-01-03T15:15:00Z,Real Madrid,Getafe,A,pinnacle,21.54,0.04434,30.0,onexbet,13,16.0,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,fc024ad509a94c943ee4a8f95afbd47a,2027-01-03T15:15:00Z,Real Madrid,Getafe,H,pinnacle,1.09,0.87626,1.12,unibet_se,13,1.07,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,fc024ad509a94c943ee4a8f95afbd47a,2027-01-03T15:15:00Z,Real Madrid,Getafe,Draw,pinnacle,12.03,0.0794,12.2,onexbet,13,7.25,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,b5903f892ee330960d3215c42390d6af,2027-01-03T17:30:00Z,Real Racing Club de Santander,Athletic Bilbao,A,pinnacle,1.78,0.53518,1.87,unibet_se,13,1.67,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,b5903f892ee330960d3215c42390d6af,2027-01-03T17:30:00Z,Real Racing Club de Santander,Athletic Bilbao,H,pinnacle,4.17,0.22844,4.24,onexbet,13,3.73,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,b5903f892ee330960d3215c42390d6af,2027-01-03T17:30:00Z,Real Racing Club de Santander,Athletic Bilbao,Draw,pinnacle,4.03,0.23638,4.24,onexbet,13,3.65,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,b8be5d6fc3274b3e4ab7f0d8b405a186,2027-01-03T17:30:00Z,Málaga,Elche CF,A,pinnacle,2.69,0.35528,2.8,unibet_se,13,2.45,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,b8be5d6fc3274b3e4ab7f0d8b405a186,2027-01-03T17:30:00Z,Málaga,Elche CF,H,pinnacle,2.54,0.37626,2.61,onexbet,13,2.35,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,b8be5d6fc3274b3e4ab7f0d8b405a186,2027-01-03T17:30:00Z,Málaga,Elche CF,Draw,pinnacle,3.56,0.26846,3.67,onexbet,13,3.25,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,6c6e37e9f543534624f7d133c221021f,2027-01-03T20:00:00Z,Celta Vigo,Deportivo La Coruña,H,pinnacle,1.84,0.51705,1.91,onexbet,13,1.72,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,6c6e37e9f543534624f7d133c221021f,2027-01-03T20:00:00Z,Celta Vigo,Deportivo La Coruña,A,pinnacle,4.38,0.21721,4.6,tipico_de,13,3.98,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,6c6e37e9f543534624f7d133c221021f,2027-01-03T20:00:00Z,Celta Vigo,Deportivo La Coruña,Draw,pinnacle,3.58,0.26575,3.74,onexbet,13,3.27,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,efabfbb5bd7d70d3ca419c19f0080f97,2027-01-04T20:00:00Z,Real Betis,Alavés,A,pinnacle,5.1,0.18649,5.35,nordicbet,13,4.35,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,efabfbb5bd7d70d3ca419c19f0080f97,2027-01-04T20:00:00Z,Real Betis,Alavés,H,pinnacle,1.61,0.59076,1.71,onexbet,13,1.55,
+2026-12-18T20:27:00+00:00,soccer_spain_la_liga,efabfbb5bd7d70d3ca419c19f0080f97,2027-01-04T20:00:00Z,Real Betis,Alavés,Draw,pinnacle,4.27,0.22275,4.36,onexbet,13,3.78,
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,b857ec611e5bcede079ed808e01ddc22,2026-12-19T14:00:00Z,Sassuolo,Parma,A,pinnacle,4.42,0.21907,4.6,matchbook,23,4.1,4.0
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,b857ec611e5bcede079ed808e01ddc22,2026-12-19T14:00:00Z,Sassuolo,Parma,H,pinnacle,1.85,0.5234,1.92,onexbet,23,1.81,1.83
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,b857ec611e5bcede079ed808e01ddc22,2026-12-19T14:00:00Z,Sassuolo,Parma,Draw,pinnacle,3.76,0.25753,3.85,unibet_se,23,3.55,3.5
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,63ec986b44f57f7b3ac8236fcb1f5436,2026-12-19T17:00:00Z,AC Milan,Como,H,pinnacle,2.59,0.37489,2.69,onexbet,23,2.43,2.5
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,63ec986b44f57f7b3ac8236fcb1f5436,2026-12-19T17:00:00Z,AC Milan,Como,A,pinnacle,2.78,0.34927,2.84,matchbook,23,2.65,2.6
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,63ec986b44f57f7b3ac8236fcb1f5436,2026-12-19T17:00:00Z,AC Milan,Como,Draw,pinnacle,3.52,0.27584,3.63,onexbet,23,3.42,3.3
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,609b2e14389497dc5d19d823b8afba64,2026-12-19T19:45:00Z,AS Roma,Juventus,H,pinnacle,1.97,0.49177,2.0,matchbook,23,1.88,1.91
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,609b2e14389497dc5d19d823b8afba64,2026-12-19T19:45:00Z,AS Roma,Juventus,A,pinnacle,4.09,0.23687,4.21,onexbet,23,3.73,3.5
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,609b2e14389497dc5d19d823b8afba64,2026-12-19T19:45:00Z,AS Roma,Juventus,Draw,pinnacle,3.57,0.27137,3.75,unibet_se,23,3.55,3.6
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,14c4687a6704cdfd2e1fbec6e1830d9d,2026-12-20T11:30:00Z,Fiorentina,Bologna,A,pinnacle,3.38,0.2871,3.45,matchbook,23,3.15,3.2
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,14c4687a6704cdfd2e1fbec6e1830d9d,2026-12-20T11:30:00Z,Fiorentina,Bologna,H,pinnacle,2.27,0.42749,2.34,matchbook,23,2.2,2.2
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,14c4687a6704cdfd2e1fbec6e1830d9d,2026-12-20T11:30:00Z,Fiorentina,Bologna,Draw,pinnacle,3.4,0.28541,3.5,unibet_se,23,3.25,3.1
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,e00b62b544ba4129ded230c9b0070d16,2026-12-20T14:00:00Z,Torino,Cagliari,A,pinnacle,4.36,0.22263,4.4,matchbook,23,3.9,3.8
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,e00b62b544ba4129ded230c9b0070d16,2026-12-20T14:00:00Z,Torino,Cagliari,H,pinnacle,2.02,0.48053,2.11,onexbet,23,1.94,2.0
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,e00b62b544ba4129ded230c9b0070d16,2026-12-20T14:00:00Z,Torino,Cagliari,Draw,pinnacle,3.27,0.29684,3.4,matchbook,23,3.25,3.1
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,3696f180e157affafd42bcf81e2e1f5f,2026-12-20T14:00:00Z,Venezia,Monza,A,pinnacle,3.22,0.30171,3.31,onexbet,23,3.03,3.0
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,3696f180e157affafd42bcf81e2e1f5f,2026-12-20T14:00:00Z,Venezia,Monza,H,pinnacle,2.35,0.4134,2.42,matchbook,23,2.23,2.2
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,3696f180e157affafd42bcf81e2e1f5f,2026-12-20T14:00:00Z,Venezia,Monza,Draw,pinnacle,3.41,0.28489,3.62,onexbet,23,3.32,3.3
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,2876473402d898662157c4c2fbf7a033,2026-12-20T17:00:00Z,Genoa,Udinese,H,pinnacle,2.33,0.41591,2.36,matchbook,23,2.25,2.2
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,2876473402d898662157c4c2fbf7a033,2026-12-20T17:00:00Z,Genoa,Udinese,A,pinnacle,3.61,0.26844,3.7,matchbook,23,3.25,3.3
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,2876473402d898662157c4c2fbf7a033,2026-12-20T17:00:00Z,Genoa,Udinese,Draw,pinnacle,3.07,0.31566,3.31,onexbet,23,3.03,3.0
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,552b63b2a82982737926242c050629ef,2026-12-20T19:45:00Z,Atalanta BC,Napoli,H,pinnacle,2.51,0.38653,2.64,onexbet,23,2.4,2.45
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,552b63b2a82982737926242c050629ef,2026-12-20T19:45:00Z,Atalanta BC,Napoli,A,pinnacle,2.62,0.37031,2.66,matchbook,23,2.52,2.5
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,552b63b2a82982737926242c050629ef,2026-12-20T19:45:00Z,Atalanta BC,Napoli,Draw,pinnacle,3.99,0.24316,4.01,onexbet,23,3.73,3.6
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,af77ba575e7ab544baf7f063b89d1d3c,2027-01-02T11:30:00Z,Cagliari,Genoa,H,pinnacle,2.84,0.33654,2.9,tipico_de,15,2.65,2.7
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,af77ba575e7ab544baf7f063b89d1d3c,2027-01-02T11:30:00Z,Cagliari,Genoa,A,pinnacle,2.78,0.3438,2.9,onexbet,15,2.5,2.7
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,af77ba575e7ab544baf7f063b89d1d3c,2027-01-02T11:30:00Z,Cagliari,Genoa,Draw,pinnacle,2.99,0.31966,3.15,unibet_se,15,2.93,2.9
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,19cd4e77eb4b0ccc0a46af26273d2cc6,2027-01-02T14:00:00Z,Fiorentina,Lazio,H,pinnacle,2.7,0.35389,2.85,unibet_se,15,2.55,2.7
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,19cd4e77eb4b0ccc0a46af26273d2cc6,2027-01-02T14:00:00Z,Fiorentina,Lazio,A,pinnacle,2.51,0.38068,2.59,onexbet,15,2.33,2.45
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,19cd4e77eb4b0ccc0a46af26273d2cc6,2027-01-02T14:00:00Z,Fiorentina,Lazio,Draw,pinnacle,3.6,0.26542,3.65,unibet_se,15,3.33,3.3
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,cfbcaad691a9bb0dd489b71b3e36af54,2027-01-02T14:00:00Z,Torino,Venezia,H,pinnacle,2.29,0.41703,2.42,onexbet,15,2.15,2.25
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,cfbcaad691a9bb0dd489b71b3e36af54,2027-01-02T14:00:00Z,Torino,Venezia,A,pinnacle,3.17,0.30126,3.3,tipico_de,15,2.92,3.0
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,cfbcaad691a9bb0dd489b71b3e36af54,2027-01-02T14:00:00Z,Torino,Venezia,Draw,pinnacle,3.39,0.28171,3.46,onexbet,15,3.22,3.25
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,548e3a827dcbe0ca258fc8b87c6cf651,2027-01-02T17:00:00Z,AS Roma,Frosinone,H,pinnacle,1.39,0.68227,1.44,onexbet,15,1.33,1.4
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,548e3a827dcbe0ca258fc8b87c6cf651,2027-01-02T17:00:00Z,AS Roma,Frosinone,A,pinnacle,6.34,0.14958,6.96,onexbet,15,5.75,6.0
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,548e3a827dcbe0ca258fc8b87c6cf651,2027-01-02T17:00:00Z,AS Roma,Frosinone,Draw,pinnacle,5.64,0.16815,6.0,tipico_de,15,5.25,4.8
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,c56867f3f674ea9250a42bfb53903091,2027-01-02T19:45:00Z,Monza,AC Milan,A,pinnacle,1.7,0.55864,1.74,onexbet,15,1.6,1.67
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,c56867f3f674ea9250a42bfb53903091,2027-01-02T19:45:00Z,Monza,AC Milan,H,pinnacle,4.8,0.19785,5.2,tipico_de,15,4.55,4.6
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,c56867f3f674ea9250a42bfb53903091,2027-01-02T19:45:00Z,Monza,AC Milan,Draw,pinnacle,3.9,0.24351,4.05,onexbet,15,3.63,3.7
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,4a44ba4af189b53114dec27d2732e98e,2027-01-03T11:30:00Z,Inter Milan,Sassuolo,H,pinnacle,1.19,0.79443,1.25,onexbet,14,1.16,1.22
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,4a44ba4af189b53114dec27d2732e98e,2027-01-03T11:30:00Z,Inter Milan,Sassuolo,A,pinnacle,11.31,0.08359,13.0,betsson,14,9.0,10.0
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,4a44ba4af189b53114dec27d2732e98e,2027-01-03T11:30:00Z,Inter Milan,Sassuolo,Draw,pinnacle,7.75,0.12198,8.2,tipico_de,14,6.0,6.5
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,59cacc326bd8d731bcd2319bd9a58cd2,2027-01-03T14:00:00Z,Udinese,Atalanta BC,A,pinnacle,2.1,0.45381,2.23,unibet_se,14,1.94,2.05
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,59cacc326bd8d731bcd2319bd9a58cd2,2027-01-03T14:00:00Z,Udinese,Atalanta BC,H,pinnacle,3.31,0.28792,3.42,onexbet,14,3.03,3.2
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,59cacc326bd8d731bcd2319bd9a58cd2,2027-01-03T14:00:00Z,Udinese,Atalanta BC,Draw,pinnacle,3.69,0.25827,3.83,onexbet,14,3.38,3.5
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,e38c9cf0c412a729c225fa2b844f4ee4,2027-01-03T14:00:00Z,Como,Lecce,H,pinnacle,1.27,0.74096,1.32,onexbet,14,1.23,1.29
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,e38c9cf0c412a729c225fa2b844f4ee4,2027-01-03T14:00:00Z,Como,Lecce,A,pinnacle,9.07,0.10375,11.0,unibet_se,14,7.75,9.5
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,e38c9cf0c412a729c225fa2b844f4ee4,2027-01-03T14:00:00Z,Como,Lecce,Draw,pinnacle,6.06,0.15528,6.5,tipico_de,14,5.1,5.0
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,a4b6f876d00cf267fe28f4bca33b3f4e,2027-01-03T17:00:00Z,Parma,Napoli,A,pinnacle,1.37,0.69118,1.44,onexbet,14,1.31,1.4
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,a4b6f876d00cf267fe28f4bca33b3f4e,2027-01-03T17:00:00Z,Parma,Napoli,H,pinnacle,7.83,0.12094,8.5,unibet_se,14,6.75,7.0
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,a4b6f876d00cf267fe28f4bca33b3f4e,2027-01-03T17:00:00Z,Parma,Napoli,Draw,pinnacle,5.04,0.18788,5.1,betsson,14,4.4,4.5
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,b55726d50de69aed81b7f557d280e5fe,2027-01-03T19:45:00Z,Bologna,Juventus,H,pinnacle,3.53,0.27053,3.73,onexbet,15,3.23,3.4
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,b55726d50de69aed81b7f557d280e5fe,2027-01-03T19:45:00Z,Bologna,Juventus,A,pinnacle,2.17,0.44008,2.2,betsson,15,1.98,2.1
+2026-12-18T20:27:00+00:00,soccer_italy_serie_a,b55726d50de69aed81b7f557d280e5fe,2027-01-03T19:45:00Z,Bologna,Juventus,Draw,pinnacle,3.3,0.28939,3.48,onexbet,15,3.05,3.2
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,592b678b0f51776333175cc4990ca4fd,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,A,pinnacle,3.45,0.28086,3.65,unibet_se,21,3.25,3.3
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,592b678b0f51776333175cc4990ca4fd,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,H,pinnacle,2.07,0.46811,2.12,matchbook,21,2.0,2.0
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,592b678b0f51776333175cc4990ca4fd,2026-12-19T14:30:00Z,FSV Mainz 05,1. FC Köln,Draw,pinnacle,3.86,0.25103,3.95,matchbook,21,3.7,3.6
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,89ba6600a4435ce9f3105249d817181f,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,H,pinnacle,1.6,0.60497,1.68,gtbets,21,1.55,1.57
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,89ba6600a4435ce9f3105249d817181f,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,A,pinnacle,5.05,0.19167,5.4,matchbook,21,4.7,4.6
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,89ba6600a4435ce9f3105249d817181f,2026-12-19T14:30:00Z,Augsburg,SC Paderborn,Draw,pinnacle,4.76,0.20335,4.9,matchbook,21,4.5,4.33
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,93366399c3dcfe51628430ae56bb543d,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,H,pinnacle,1.43,0.67458,1.51,gtbets,21,1.42,1.4
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,93366399c3dcfe51628430ae56bb543d,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,A,pinnacle,6.13,0.15736,6.6,matchbook,21,5.4,5.5
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,93366399c3dcfe51628430ae56bb543d,2026-12-19T14:30:00Z,Bayer Leverkusen,Eintracht Frankfurt,Draw,pinnacle,5.74,0.16806,6.0,matchbook,21,5.25,5.0
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,H,pinnacle,1.75,0.55413,1.82,gtbets,21,1.68,1.73
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,A,pinnacle,4.37,0.22191,4.7,matchbook,21,4.25,4.0
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,49b6a52e56428849ae93399bf72cae75,2026-12-19T14:30:00Z,Elversberg,Hamburger SV,Draw,pinnacle,4.33,0.22396,4.4,matchbook,21,4.05,3.9
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,97932228df42d4a81f22f3863058756c,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,A,pinnacle,3.45,0.28071,3.65,matchbook,21,3.25,3.2
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,97932228df42d4a81f22f3863058756c,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,H,pinnacle,1.94,0.49919,2.03,onexbet,21,1.9,1.91
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,97932228df42d4a81f22f3863058756c,2026-12-19T17:30:00Z,RB Leipzig,Borussia Dortmund,Draw,pinnacle,4.4,0.2201,4.5,unibet_se,21,4.1,4.0
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,H,pinnacle,2.03,0.47706,2.08,matchbook,21,1.95,1.95
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,A,pinnacle,3.64,0.26606,3.75,unibet_se,21,3.35,3.4
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,ee0009f28c6f14f1b2a19ced97417757,2026-12-20T14:30:00Z,SC Freiburg,VfB Stuttgart,Draw,pinnacle,3.77,0.25688,4.1,unibet_se,21,3.7,3.6
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,2e239394231e332cde58e71075761dab,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,A,pinnacle,1.82,0.5322,1.84,onexbet,21,1.75,1.75
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,2e239394231e332cde58e71075761dab,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,H,pinnacle,3.85,0.25159,4.1,unibet_se,21,3.8,3.75
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,2e239394231e332cde58e71075761dab,2026-12-20T16:30:00Z,Union Berlin,TSG Hoffenheim,Draw,pinnacle,4.48,0.21621,4.6,matchbook,21,4.05,4.0
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,005d267794d4bac59dfb8b4e7231c828,2026-12-20T18:30:00Z,FC Schalke 04,Borussia Monchengladbach,A,pinnacle,3.13,0.30962,3.23,onexbet,21,3.03,3.0
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,005d267794d4bac59dfb8b4e7231c828,2026-12-20T18:30:00Z,FC Schalke 04,Borussia Monchengladbach,H,pinnacle,2.19,0.44252,2.28,matchbook,21,2.1,2.1
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,005d267794d4bac59dfb8b4e7231c828,2026-12-20T18:30:00Z,FC Schalke 04,Borussia Monchengladbach,Draw,pinnacle,3.91,0.24786,3.95,matchbook,21,3.65,3.6
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,4c4858db14ce3266a9b1737a2e324590,2027-01-08T19:30:00Z,Borussia Dortmund,FSV Mainz 05,H,pinnacle,1.6,0.59304,1.65,onexbet,9,1.52,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,4c4858db14ce3266a9b1737a2e324590,2027-01-08T19:30:00Z,Borussia Dortmund,FSV Mainz 05,A,pinnacle,4.91,0.19325,5.13,onexbet,9,4.35,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,4c4858db14ce3266a9b1737a2e324590,2027-01-08T19:30:00Z,Borussia Dortmund,FSV Mainz 05,Draw,pinnacle,4.44,0.21371,4.62,onexbet,9,3.98,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,e89e1193e6959ff67bee0e3abb54038e,2027-01-09T14:30:00Z,1. FC Köln,SC Freiburg,H,pinnacle,3.06,0.31196,3.12,onexbet,9,2.75,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,e89e1193e6959ff67bee0e3abb54038e,2027-01-09T14:30:00Z,1. FC Köln,SC Freiburg,A,pinnacle,2.29,0.41685,2.36,onexbet,9,2.1,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,e89e1193e6959ff67bee0e3abb54038e,2027-01-09T14:30:00Z,1. FC Köln,SC Freiburg,Draw,pinnacle,3.52,0.27119,3.67,onexbet,9,3.33,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,4e3ad276c5c0230afccf771317dddbd3,2027-01-09T14:30:00Z,VfB Stuttgart,Augsburg,A,pinnacle,3.4,0.28029,3.81,onexbet,9,3.32,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,4e3ad276c5c0230afccf771317dddbd3,2027-01-09T14:30:00Z,VfB Stuttgart,Augsburg,H,pinnacle,1.83,0.52076,1.85,onexbet,9,1.7,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,4e3ad276c5c0230afccf771317dddbd3,2027-01-09T14:30:00Z,VfB Stuttgart,Augsburg,Draw,pinnacle,4.79,0.19895,4.72,onexbet,9,3.98,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,3bdf7c83e4ff46b90b26ac63815eebb5,2027-01-09T14:30:00Z,Eintracht Frankfurt,FC Schalke 04,H,pinnacle,1.59,0.5973,1.67,onexbet,9,1.5,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,3bdf7c83e4ff46b90b26ac63815eebb5,2027-01-09T14:30:00Z,Eintracht Frankfurt,FC Schalke 04,A,pinnacle,4.98,0.19071,5.2,tipico_de,9,4.4,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,3bdf7c83e4ff46b90b26ac63815eebb5,2027-01-09T14:30:00Z,Eintracht Frankfurt,FC Schalke 04,Draw,pinnacle,4.48,0.21199,4.62,onexbet,9,4.05,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,b197bca8515e1fc39a986bc94d63e357,2027-01-09T14:30:00Z,TSG Hoffenheim,Elversberg,A,pinnacle,4.16,0.22859,4.41,onexbet,9,3.78,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,b197bca8515e1fc39a986bc94d63e357,2027-01-09T14:30:00Z,TSG Hoffenheim,Elversberg,H,pinnacle,1.68,0.56603,1.75,onexbet,9,1.59,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,b197bca8515e1fc39a986bc94d63e357,2027-01-09T14:30:00Z,TSG Hoffenheim,Elversberg,Draw,pinnacle,4.63,0.20538,4.6,tipico_de,9,4.1,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,3c4ae8f75fd102f7569b507f11643137,2027-01-09T14:30:00Z,SC Paderborn,RB Leipzig,A,pinnacle,1.65,0.57571,1.7,onexbet,9,1.57,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,3c4ae8f75fd102f7569b507f11643137,2027-01-09T14:30:00Z,SC Paderborn,RB Leipzig,H,pinnacle,4.38,0.21688,4.67,onexbet,9,3.85,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,3c4ae8f75fd102f7569b507f11643137,2027-01-09T14:30:00Z,SC Paderborn,RB Leipzig,Draw,pinnacle,4.58,0.20741,4.67,onexbet,9,4.1,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,045554c6f8416a70293a35ae85056913,2027-01-09T17:30:00Z,Borussia Monchengladbach,Bayern Munich,A,pinnacle,1.3,0.72918,1.36,onexbet,9,1.27,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,045554c6f8416a70293a35ae85056913,2027-01-09T17:30:00Z,Borussia Monchengladbach,Bayern Munich,H,pinnacle,7.74,0.12247,8.4,nordicbet,9,6.1,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,045554c6f8416a70293a35ae85056913,2027-01-09T17:30:00Z,Borussia Monchengladbach,Bayern Munich,Draw,pinnacle,6.39,0.14835,6.5,tipico_de,9,5.25,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,03534eab545cf97fa00c932a7cdad807,2027-01-10T14:30:00Z,Werder Bremen,Union Berlin,A,pinnacle,4.48,0.21232,4.9,nordicbet,9,4.25,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,03534eab545cf97fa00c932a7cdad807,2027-01-10T14:30:00Z,Werder Bremen,Union Berlin,H,pinnacle,1.64,0.58,1.7,onexbet,9,1.54,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,03534eab545cf97fa00c932a7cdad807,2027-01-10T14:30:00Z,Werder Bremen,Union Berlin,Draw,pinnacle,4.58,0.20768,4.6,tipico_de,9,3.9,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,10c6717593c6e1c3e7023272efe3730f,2027-01-10T16:30:00Z,Hamburger SV,Bayer Leverkusen,A,pinnacle,1.54,0.61613,1.58,onexbet,9,1.46,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,10c6717593c6e1c3e7023272efe3730f,2027-01-10T16:30:00Z,Hamburger SV,Bayer Leverkusen,H,pinnacle,5.13,0.18496,5.69,onexbet,9,4.55,
+2026-12-18T20:27:00+00:00,soccer_germany_bundesliga,10c6717593c6e1c3e7023272efe3730f,2027-01-10T16:30:00Z,Hamburger SV,Bayer Leverkusen,Draw,pinnacle,4.77,0.19892,4.83,onexbet,9,4.25,
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,H,pinnacle,2.63,0.36336,2.83,onexbet,16,2.52,2.62
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,A,pinnacle,2.54,0.37624,2.65,onexbet,16,2.37,2.45
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,c44277ff0597923c6275930c59af3302,2027-01-02T16:00:00Z,Brest,Marseille,Draw,pinnacle,3.67,0.2604,3.75,unibet_se,16,3.33,3.3
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,21f498137d04d93d35bf418f2a99467a,2027-01-02T20:00:00Z,AS Monaco,Nice,H,pinnacle,1.93,0.49309,2.02,onexbet,16,1.83,1.91
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,21f498137d04d93d35bf418f2a99467a,2027-01-02T20:00:00Z,AS Monaco,Nice,A,pinnacle,3.78,0.25177,3.9,unibet_se,16,3.47,3.6
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,21f498137d04d93d35bf418f2a99467a,2027-01-02T20:00:00Z,AS Monaco,Nice,Draw,pinnacle,3.73,0.25514,3.85,unibet_se,16,3.5,3.5
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,4090dc4cb10ca182aaeceebaf1ec4eea,2027-01-02T20:00:00Z,Toulouse,Angers,A,pinnacle,5.84,0.16257,6.47,onexbet,16,5.4,5.75
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,4090dc4cb10ca182aaeceebaf1ec4eea,2027-01-02T20:00:00Z,Toulouse,Angers,H,pinnacle,1.51,0.62876,1.55,unibet_se,16,1.43,1.5
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,4090dc4cb10ca182aaeceebaf1ec4eea,2027-01-02T20:00:00Z,Toulouse,Angers,Draw,pinnacle,4.55,0.20867,4.62,onexbet,16,4.25,4.2
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,8f6ffa84b862696e58ac925c172d29dc,2027-01-02T20:00:00Z,Lorient,Auxerre,A,pinnacle,4.9,0.19397,5.18,onexbet,16,4.45,4.6
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,8f6ffa84b862696e58ac925c172d29dc,2027-01-02T20:00:00Z,Lorient,Auxerre,H,pinnacle,1.72,0.55258,1.81,unibet_se,16,1.64,1.7
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,8f6ffa84b862696e58ac925c172d29dc,2027-01-02T20:00:00Z,Lorient,Auxerre,Draw,pinnacle,3.75,0.25345,3.9,onexbet,16,3.5,3.5
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,906346f7b6b9a79b8e1995cdcbfc8120,2027-01-02T20:00:00Z,Troyes,Rennes,A,pinnacle,1.98,0.48113,2.06,onexbet,16,1.85,1.95
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,906346f7b6b9a79b8e1995cdcbfc8120,2027-01-02T20:00:00Z,Troyes,Rennes,H,pinnacle,3.57,0.26685,3.77,onexbet,16,3.37,3.5
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,906346f7b6b9a79b8e1995cdcbfc8120,2027-01-02T20:00:00Z,Troyes,Rennes,Draw,pinnacle,3.78,0.25202,3.9,unibet_se,16,3.53,3.5
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,16d4202a7f755779fa815ff5d73699b1,2027-01-03T14:00:00Z,Le Mans FC,Lyon,H,pinnacle,3.97,0.24022,4.42,onexbet,16,3.6,3.9
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,16d4202a7f755779fa815ff5d73699b1,2027-01-03T14:00:00Z,Le Mans FC,Lyon,A,pinnacle,1.93,0.49413,1.97,onexbet,16,1.79,1.85
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,16d4202a7f755779fa815ff5d73699b1,2027-01-03T14:00:00Z,Le Mans FC,Lyon,Draw,pinnacle,3.59,0.26565,3.8,unibet_se,16,3.32,3.3
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,21a1e2ea6ee3772f08e760905c541ce9,2027-01-03T16:15:00Z,Paris FC,Le Havre,A,pinnacle,8.57,0.11041,9.5,unibet_se,16,6.9,7.5
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,21a1e2ea6ee3772f08e760905c541ce9,2027-01-03T16:15:00Z,Paris FC,Le Havre,H,pinnacle,1.33,0.71141,1.41,onexbet,16,1.28,1.36
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,21a1e2ea6ee3772f08e760905c541ce9,2027-01-03T16:15:00Z,Paris FC,Le Havre,Draw,pinnacle,5.31,0.17819,5.5,unibet_se,16,4.7,4.75
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,98c1ced08a0ac8a0b3456f9d863eaae4,2027-01-03T16:15:00Z,Lille,Strasbourg,H,pinnacle,1.97,0.48309,2.01,onexbet,16,1.81,1.91
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,98c1ced08a0ac8a0b3456f9d863eaae4,2027-01-03T16:15:00Z,Lille,Strasbourg,A,pinnacle,3.86,0.24655,4.4,unibet_se,16,3.55,3.8
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,98c1ced08a0ac8a0b3456f9d863eaae4,2027-01-03T16:15:00Z,Lille,Strasbourg,Draw,pinnacle,3.52,0.27036,3.85,unibet_se,16,3.27,3.3
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,38cfbed2cdabbe641819359c89c516a3,2027-01-03T19:45:00Z,RC Lens,Paris Saint Germain,A,pinnacle,1.63,0.58251,1.7,onexbet,16,1.52,1.61
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,38cfbed2cdabbe641819359c89c516a3,2027-01-03T19:45:00Z,RC Lens,Paris Saint Germain,H,pinnacle,4.63,0.20507,5.0,unibet_se,16,4.2,4.33
+2026-12-18T20:27:00+00:00,soccer_france_ligue_one,38cfbed2cdabbe641819359c89c516a3,2027-01-03T19:45:00Z,RC Lens,Paris Saint Germain,Draw,pinnacle,4.47,0.21241,4.75,coolbet,16,4.1,4.2
